@@ -1,4 +1,3 @@
-# CTI Terms
 ### This is a list of terms commonly used on this wiki and on the [CTI forums](https://www.cti-community.net/forum)
 Term | Definition
 --- | ---
