@@ -7,8 +7,8 @@ Key | *"start"*
 Values | *"start"*, *"draw"*
 
 ## Description
-The START parameter includes information on when the card should start.
-It's not optional and doesn't interact with any other parameter.
+The START parameter includes information on when the card should start.  
+It's not optional and doesn't interact with any other parameter.  
 It can be either set to start a card at the start of a Tease or when the card is first drawn (displayed).
 
 ## Values
