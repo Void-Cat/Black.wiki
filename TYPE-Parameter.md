@@ -73,8 +73,9 @@ The slidetime value changes the time in seconds on each slide.
 The ACTION value for this TYPE value provides the adjustment for the slide time. 
 
 ### `"stop"`
-The stop parameter modifies the users ability to quit the slide or it's penalisation.  
+The stop value modifies the users ability to quit the slide or it's penalisation.  
 This TYPE value is also used for quitting the tease. It all depends on the corresponding ACTION value:
+
 ACTION value | Description
 --- | ---
 `"block"` | Blocks the user from quitting the tease until the UNTIL parameter is met.
