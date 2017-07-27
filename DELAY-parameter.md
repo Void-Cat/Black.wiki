@@ -17,3 +17,7 @@ It's value should represent the flat number of slides to wait until executing th
 The DELAY parameter should, if used be a String (surrounded by quotes) giving any number above -1.  
 If not defined the default delay will be *"1"*.  
 If the *"on"* TYPE is used however, the default delay is *"0"*.
+
+> ### Learn More
+> [[Next parameter: CONDITIONAL|CONDITIONAL parameter]]  
+> [[All parameters|Card Parameters]]
