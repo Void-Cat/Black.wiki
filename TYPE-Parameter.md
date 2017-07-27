@@ -21,6 +21,7 @@ The chance to cum value modifies the chance to cum.
 This value can be provided as such or with the `:force` modifier.  
 If the `:force` modifier is used (i.e. `"ctc:force"`), the player will be penalized if the chance to cum is not used before the UNTIL parameter is met.  
 It's ACTION value should be:
+
 Orgasm | ACTION value
 --- | ---:
 full | `"full"`
