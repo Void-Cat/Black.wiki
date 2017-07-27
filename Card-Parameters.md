@@ -29,7 +29,7 @@ It's value should be a single type a long list of possible types.
 ### [[FORS parameter|FORS parameter]]
 The FORS parameter indicates for which type of [[event|Events]] the action should be called.  
 It's **not optional** and doesn't interact with other parameters.  
-It's value would be a `type:` modifier, or event modifier.
+It's value would be a `type:` modifier.
 
 ### [[ACTION parameter|ACTION parameter]]
 The ACTION parameter indicates what action to take if START, CONDITIONAL, DELAY and FORS are all passed.  
