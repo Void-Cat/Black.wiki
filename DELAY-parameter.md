@@ -14,6 +14,6 @@ It's an optional parameter and also doesn't interact with any other parameters.
 It's value should represent the flat number of slides to wait until executing the action.
 
 ## Value
-The DELAY parameter should, if used be a String (surrounded by quotes) giving any number above -1.
-If not defined the default delay will be *"1"*.
+The DELAY parameter should, if used be a String (surrounded by quotes) giving any number above -1.  
+If not defined the default delay will be *"1"*.  
 If the *"on"* TYPE is used however, the default delay is *"0"*.
