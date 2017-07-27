@@ -21,7 +21,7 @@ It's value should exist of at least two or three parts sperated by colons (`:`) 
 * A comparator (e.g. `=` or `>`, etc.) (*Only when comparing sublevel*)
 * A value to compare to.
 
-### [[TYPE parameter|TYPE paramater]]
+### [[TYPE parameter|TYPE parameter]]
 The TYPE parameter indicates how the ACTION parameter should be interpreted, and what variables to modify.  
 TYPE is **not optional** and works in tandem with the ACTION parameter.  
 It's value should be a single type a long list of possible types.
