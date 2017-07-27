@@ -1,4 +1,4 @@
-## Construction
+## Creation
 
 A CTIS or CTIS Script card is built up out of two components.
 * An image, which is the same as a normal CTI1 instruction card.
@@ -6,6 +6,11 @@ A CTIS or CTIS Script card is built up out of two components.
 
 When scanning for cards Black scans solely for images, namely the card images and stores their paths.
 Then Black checks if their are any files with the same name and the `.ctis` extension in the same location as the images.
+**This is why the `.ctis` file should be in the same place as the card.**
+
+A fully fledged CTIS card can be created in Black's [[cardmaker|Black Cardmaker]].
+It can of course also be done manually but this is not recommended.
+To create a card manually, one should create a CTI1 card first, and create a JSON file in the same place with the correct [[JSON build-up|JSON build-up]].
 
 ## Capabilities
 
