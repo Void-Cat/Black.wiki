@@ -109,6 +109,17 @@ Multiplication | `"*3"` | Multiplies the current value (example: multiplies by 3
 Division | `"/2"` | Devides the current value (example: devides by 2)
 Setting | `"=4"` | Sets the value to something (example: sets value to 4)
 
+### TYPE is `"skip"`
+The skip value sets the slide to the specified instruction card, in the future or past.
+How many instruction card it advances (or goes back) and to what instruction card it does, are defined by the ACTION value.  
+It's ACTION value is built up out of two componenets seperated by a `:`:
+* The 'distance' to skip
+* The type of instruction card to skip to
+
+For instance, when skipping two Nice Mistresses ahead, you'd use `"action": "2:nice mistress"`.  
+Skipping backwards is also possible, using a negative value, namely `"action": "-2:nice mistress"` skips back two mistresses.  
+Using zero won't accomplish anything.
+
 ### TYPE is `"stop"`
 The stop TYPE value modifies the users ability to quit the slide or it's penalisation.  
 This TYPE value is also used for quitting the tease. It all depends on the corresponding ACTION value:
