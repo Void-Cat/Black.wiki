@@ -48,6 +48,12 @@ Unlike the FORS parameter, the UNTIL parameter can make use of a special `*` mod
 This modifier when applied can be used to indicate the amount of times an UNTIL parameter has to be met before it's actually passed.  
 For instance, when waiting for two 'Nice Mistress' cards you can use `"until": "type:instruction:mistress*2"` to make sure the UNTIL value is only met after a second 'Nice Mistress' card.
 
+### The `+` modifier
+*Added in version 1.2.1.*
+Along with the `*` modifier, the UNTIL parameter can make use of the `+` modifier.
+This modifier delays execution of the UNTIL parameter and the AFTER value after the until is initially met.
+This means that if you have `"until": "type:instruction:mistress+1"` the ACTION will execute for one more slide (if CONDITIONAL, START and FORS are met).
+
 ### Example
 The following example shows a card which runs for until a 'Chance to Cum' card appears:
 ```javascript
