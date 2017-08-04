@@ -4,7 +4,7 @@ Property | Description
 --- | ---
 Optional | No
 Key | `"type"`
-Values | `"chastity"`, `"ctc"`, `"ignore"`, `"instruction"`, `"item"`, `"key"`, `"mood"`, `"on"`, `"position"`, `"setslide"`, `"slidetime"`, `"stop"`, `"strokecount"`, `"sublevel"`
+Values | `"chastity"`, `"ctc"`, `"ignore"`, `"instruction"`, `"item"`, `"key"`, `"mood"`, `"on"`, `"position"`, `"setslide"`, `"skip"`, `"slidetime"`, `"stop"`, `"strokecount"`, `"sublevel"`
 
 ## Description
 The TYPE parameter indicates how the ACTION parameter should be interpreted, and what variables to modify.  
@@ -67,6 +67,10 @@ The actual position text is provided by the ACTION value.
 ### `"setslide"`
 Setslide sets advances to another slide.  
 How it advances (or goes back) is defined by the ACTION value.
+
+### `"skip"`
+The skip value sets the slide to the specified instruction card, in the future or past.
+How many instruction card it advances (or goes back) and to what instruction card it does, are defined by the ACTION value.
 
 ### `"slidetime"`
 The slidetime value changes the time in seconds on each slide.  
