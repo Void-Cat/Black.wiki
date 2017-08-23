@@ -9,6 +9,8 @@ Default | Omitted
 ## Description
 The CONDITIONAL parameter or conditional for short, check a certain if a certain condition is met.  
 The condition may use the :force modifier to indicate that if it's not met. The card will not execute at all.  
+> Please note that CONDITIONAL blocks the action from running, it *will* still show the card like normal.
+
 If the :force modifier is not used the card will keep trying until the condition is met or until the UNTIL parameter is called.  
 This parameter is optional and also doesn't interact with any other parameters.  
 It's value should exist of at least two or three parts sperated by colons (:) and include:
