@@ -21,4 +21,4 @@
   * [[Mood|Mood]]
 * [[Cardmaker|Black Cardmaker]]
 * [[Profile|Black Profile]]
-* [[Changelog|Changelog]]
+* [[Changelog|https://github.com/Galactic-Cat/Black/releases]]
