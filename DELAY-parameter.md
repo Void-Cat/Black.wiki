@@ -3,9 +3,9 @@
 Property | Description
 --- | ---:
 Optional | Yes
-Key | *"delay"*
-Values | *"#"*, where # is a number, at least 0
-Default | *"1"*
+Key | `"delay"`
+Values | `"#"`, where # is a number, at least 0
+Default | `"1"`
 
 ## Description
 
