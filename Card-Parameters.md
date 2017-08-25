@@ -43,3 +43,7 @@ The UNTIL parameter is optional but when excluded will cause the Card to last un
 ### [[AFTER parameter|AFTER parameter]]
 The AFTER parameter defines an action to run if the UNTIL parameter is called. Note that this can be a completely new CTIS action and can be used for some crazy shizzle.  
 It's optional and never executes before UNTIL is called. *The one exeption being when using the 'on' TYPE*
+
+### [[PRIORITY parameter|PRIORITY parameter]]
+The PRIORITY parameter decides which cards to run and which cards to ignore.  
+It's an optional parameter and cards without it won't be ignored.  
