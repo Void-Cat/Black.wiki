@@ -17,6 +17,7 @@ Because the ACTION values are dependent on what [[TYPE parameter|TYPE parameter]
 
 ### TYPE is `"chastity"`
 This TYPE value toggles chastity and the ACTION values work as follows:
+
 ACTION value | Description
 --- | ---
 `"true"` | Enables the Chastity item and mutes the stroke ticker
