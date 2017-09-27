@@ -112,6 +112,6 @@ The following is an example of an card which adds the item 'collar' for the user
 ```
 
 > ### Learn more
-> [[Next parameter: FORS|FORS parameter]]  
+> [[Next parameter: PRIORITY|PRIORITY parameter]]  
 > [[ACTION parameter|ACTION parameter]]  
 > [[All parameters|Card Parameters]]
