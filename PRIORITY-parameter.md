@@ -31,5 +31,5 @@ The priority values should be a real number. For style, preferrably whole number
 ```
 
 > ### Learn more
-> [[Next parameter: CONDITIONAL|CONDITIONAL parameter]]  
+> [[Next parameter: FORS|FORS parameter]]  
 > [[All parameters|Card Parameters]]
