@@ -10,7 +10,8 @@ The ACTION parameter indicates what action to take if START, CONDITIONAL, DELAY 
 Most of the time ACTION is non optional. It works in tandem with the TYPE parameter.  
 It's value depends on whatever TYPE value is chosen.
 Most ACTION values are only in effect until the UNTIL parameter is met.  
-This does not apply if the UNTIL parameter is not given, `"instant"` or `"end"`.
+This does not apply if the UNTIL parameter is not given, `"instant"` or `"end"`.  
+This effect is called 'clean' and can be negated by defining the CLEAN parameter as `"false"`.
 
 ## Values
 Because the ACTION values are dependent on what [[TYPE parameter|TYPE parameter]] is chosen they will be sorted as such.
