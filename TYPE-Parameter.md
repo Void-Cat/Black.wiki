@@ -13,8 +13,13 @@ It's value should be a single type a long list of possible types.
 
 ## Values
 ### `"chastity"`
-The chastity value modifies wether or not the player is in chastity.
+The chastity value modifies wether or not the user is in chastity.
 It's ACTION value should either be `"true"` or `"false"` depending on purpose.
+
+### `"contact"`
+The contact value allows a card to communicate with the user.  
+It can show messages, prompt for a textual answer, and allow options.  
+It's ACTION value is a complex object, denoting options, color, text, and more.
 
 ### `"ctc"` (Chance to Cum)
 The chance to cum value modifies the chance to cum.  
@@ -40,8 +45,9 @@ The instruction will only dissappear when the UNTIL variable is met.
 
 ### `"item"`
 The item value causes an item to appear on screen in the item menu for the user to equip.  
-Whatever the item's name is should be provided in the ACTION parameter.  
-The item will only dissappear when a key is used on it or the UNTIL variable is met.
+Whatever the item's name is should be provided, and in which 'slot' it's placed, in the ACTION parameter.  
+Slots aren't necessary or strict, but are recommended.  
+The item will only disappear when a key is used on it or the UNTIL variable is met.
 
 ### `"key"`
 The key value increases (or decreases) the amount of keys at the users disposal.  
@@ -96,16 +102,16 @@ Here -5 is completely defiant and 5 is completely submissive.
 The ACTION value can be used to adjust the sublevel, by addition, subtraction or just plain setting.
 
 ### Example
-The following is an example of an card which adds the item 'collar' for the user.
+The following is an example of a card which doubles the strokecount.
 ```javascript
 {
   "actions": [
      {
        // START parameter
-       "type": "item", // Specify the item TYPE
+       "type": "strokecount", // Specify the strokecount TYPE
        // FORS parameter
-       "action": "Collar", // Add the 'collar' item
-       // OTHER parameters
+       "action": "*2", // Double it
+       // Other parameters
      }
   ]
 }
