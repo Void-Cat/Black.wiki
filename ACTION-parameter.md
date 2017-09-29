@@ -24,6 +24,10 @@ ACTION value | Description
 `"true"` | Enables the Chastity item and mutes the stroke ticker
 `"false"` | Disables the Chastity item and unmutes the stroke ticker
 
+### TYPE is `"contact"`
+The ACTION value for the `"contact"` TYPE is long and complex.
+Therefore it was moved to [[this subpage|Contact ACTION]].
+
 ### TYPE is `"ctc"`
 This TYPE value determines if the user may orgasm fully if at all.  
 The ACTION values are as follows: 
@@ -48,8 +52,28 @@ Therefor, the ACTION value should just be a string of text.
 
 ### TYPE is `"item"`
 This TYPE value causes an item to appear on screen in the item menu for the user to equip.  
-Whatever the item's name is should be provided in the ACTION parameter.  
-Therefor, the ACTION value should be the items name. For instance: `"Collar"`. It can be anything.
+The ACTION value should be an array (square brackets) with the slot and itemname. Or simply, but rather not, simply the item name.  
+For instance when equipping a color a correct value would be: `["neck", "Crazy cool collar"]`  
+Whenever an item is equipped on a filled slot it replaces the item.  
+There's the following convention when it comes to item slots:  
+* Head
+* Mouth
+* Neck
+* Chest
+* Arms
+* Wrists
+* Waist
+* Chastity (special for chastity belts)
+* Penis
+* Vagina
+* Urethra
+* Ass
+* Legs
+* Ankles
+
+You can also unlock an item in a certain slot by providing "unlock" as the first item in the array, followed by the slot you wish to unlock. For instance `["unlock", "waist"]`.  
+Please keep in mind that equipping chastity belts can better be done by using the `"chastity"` TYPE.
+If you want to equip an item outside of a slot, you can do so by just supplying the item name as action value. For instance: `"crazy cool collar"`.
 
 ### TYPE is `"key"`
 This TYPE value adds keys to the users pool.  
