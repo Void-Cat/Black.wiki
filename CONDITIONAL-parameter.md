@@ -2,7 +2,7 @@
 Property | Description
 --- | ---:
 Optional | Yes
-Key | *"conditional"*
+Key | `"conditional"`
 Value | A check for certain parameters
 Default | Omitted
 
