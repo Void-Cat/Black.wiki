@@ -156,7 +156,7 @@ Here if the user decide to set the strokecount to 0, he/she will receive 2 keys.
             "action": "=//carry//",
             "until": "instant"
           },
-          "prompt:0": { // Watch the colon's (:) here!
+          "prompt:0": { // Watch the colons (:) here!
             "start": "draw",
             "type": "key",
             "fors": "instant",
