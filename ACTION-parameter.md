@@ -75,16 +75,19 @@ You can also unlock an item in a certain slot by providing "unlock" as the first
 Please keep in mind that equipping chastity belts can better be done by using the `"chastity"` TYPE.
 If you want to equip an item outside of a slot, you can do so by just supplying the item name as action value. For instance: `"crazy cool collar"`.
 
+
 ### TYPE is `"key"`
 This TYPE value adds keys to the users pool.  
 The ACTION value provided determines how many.
 > This is the only TYPE parameter for which ACTION is optional. The default is `"1"`.  
 The ACTION value should be any whole number. Even negative numbers (to subtract keys) are possible.
 
+
 ### TYPE is `"mood"`
 This TYPE value allows making the mood better or worse.  
 The ACTION value provided should either be `"good"` or `"bad"` to do this.  
 `"good"` will up the mood, whilst `"bad"` will worsen it.
+
 
 ### TYPE is `"on"`
 This TYPE value provides a method to wait for a specific event listened for by the FORS parameter.  
@@ -112,11 +115,13 @@ The following example display a card which waits for the player to cum, and then
 }
 ```
 
+
 ### TYPE is `"position"`
 The position TYPE value sets the position displayed on screen for the user.  
 This represents the position the user should be holding.  
 The actual position text is provided by the ACTION value.  
 Therefor, the ACTION value should provide a string of text. For instance: `"On the floor"`.
+
 
 ### TYPE is `"setslide"`, `"slidetime"`, or `"strokecount"`
 These types all modify a numerical value. Namely:
@@ -134,6 +139,15 @@ Subtraction | `"-1"` | Subtracts from the current value (example: subtracts 1)
 Multiplication | `"*3"` | Multiplies the current value (example: multiplies by 3)
 Division | `"/2"` | Devides the current value (example: devides by 2)
 Setting | `"=4"` | Sets the value to something (example: sets value to 4)
+Switching | See below | Cycles trough multiple modifiers (only slidetime and strokecount)
+
+**Switching** (only for `"slidetime"` and `"strokecount"` TYPEs)  
+You can also cycle through multiple modifiers in order (one per slide), this is what switching is for.  
+For example: when wanting to switch between 5 en 15 strokes per slide, you can use `"sw:5,15"` or `"sw:=5,=15"`.  
+But you can also do a 'two steps forward, one step back' kinda thing with `"sw:+2,-1"` or `"sw:+1,+1,-1"`.  
+Please note that the order in which the modifiers are performed are kept.  
+Also note that using `"fors": "instant"` or `"until": "instant"`, will result in only the first modifier being run.
+
 
 ### TYPE is `"skip"`
 The skip value sets the slide to the specified instruction card, in the future or past.
@@ -146,6 +160,7 @@ For instance, when skipping two Nice Mistresses ahead, you'd use `"action": "2:n
 Skipping backwards is also possible, using a negative value, namely `"action": "-2:nice mistress"` skips back two mistresses.  
 Using zero won't accomplish anything.
 
+
 ### TYPE is `"stop"`
 The stop TYPE value modifies the users ability to quit the slide or it's penalisation.  
 This TYPE value is also used for quitting the tease. It all depends on the corresponding ACTION value:
@@ -155,6 +170,7 @@ ACTION value | Description
 `"block"` | Blocks the user from quitting the tease until the UNTIL parameter is met.
 `"allow"` | Allows the user to quit the tease without being penalized for it until the UNTIL parameter is met.
 `"quit"` | Quits the tease.
+
 
 ### TYPE is `"sublevel"`
 Used to set the sublevel (or submission level) to a value between 5 and -5.  
@@ -166,6 +182,7 @@ Modifier | Example | Description
 Addition | `"+1"` | Adds to the current value (example: adds 1)
 Subtraction | `"-1"` | Subtracts from the current value (example: subtracts 1)
 Setting | `"=4"` or `"4"` | Sets the value to something (example: sets value to 4)
+
 
 > ### Learn more
 > [[Next parameter: UNTIL|UNTIL parameter]]  
