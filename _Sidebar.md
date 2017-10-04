@@ -3,6 +3,7 @@
 
 ### [[CTIS Cards|CTIS cards]]
 * [[JSON build-up|JSON build-up]]
+* [[Card Properties|Card Properties]]
 * [[Card Parameters|Card Parameters]]
   * [[START parameter|START parameter]]
   * [[DELAY parameter|DELAY parameter]]
