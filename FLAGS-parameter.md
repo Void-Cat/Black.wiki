@@ -1,3 +1,6 @@
+## NOTICE
+**Currently not yet implemented.** Will arrive in version 1.7.0
+
 ## Quick Info
 Property | Description
 --- | ---:
