@@ -36,4 +36,5 @@ This is easiest explained with an example. Following is one where the AFTER para
 There're no limitations to the AFTER variable, so nesting AFTER variables is possible, but often not nessecary.
 
 > ### Learn more
+> [[Next parameter: FLAGS|FLAGS parameter]]  
 > [[All parameters|Card Parameters]]
