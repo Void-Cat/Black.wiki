@@ -47,3 +47,7 @@ It's optional and never executes before UNTIL is called. *The one exeption being
 ### [[PRIORITY parameter|PRIORITY parameter]]
 The PRIORITY parameter decides which cards to run and which cards to ignore.  
 It's an optional parameter and cards without it won't be ignored.  
+
+### [[FLAGS parameter|FLAGS parameter]]
+The FLAGS parameter allows for extra options with certain TYPE parameters.
+This parameter currently limited, and will always be optional, and probably not needed very often.
