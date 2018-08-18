@@ -1,5 +1,5 @@
 # Welcome to the Black wiki!
-> Please note that this wiki is very much work in progress and will continue to expand rapidly over the following month.
+> Please note that this wiki is very much work in progress.
 
 ## Introduction to Custom Tease Instructor
 ### What is CTI?
