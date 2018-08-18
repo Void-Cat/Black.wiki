@@ -23,3 +23,5 @@ ACTION | The ACTION parameter for a CTIS card, indicating what action the card s
 UNTIL | The UNTIL parameter for a CTIS card, indicating when the card's action should no longer apply
 AFTER | The AFTER advanced parameter for a CTIS card, indicating an array of actions to activate after the cards UNTIL parameter fires
 DELAY | The DELAY advanced parameter for a CTIS card, indicating a number of slides to wait before running the cards after it's first drawn
+CLEAN | The CLEAN advanced parameter for a CTIS card, indicating wether or not to a card should clean it's effects up after being over
+FLAGS | The FLAGS advanced parameter for a CTIS card, indicating several extra options for certain TYPE cards.
