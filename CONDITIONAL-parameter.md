@@ -13,7 +13,7 @@ The condition may use the :force modifier to indicate that if it's not met. The 
 
 If the :force modifier is not used the card will keep trying until the condition is met or until the UNTIL parameter is called.  
 This parameter is optional and also doesn't interact with any other parameters.  
-It's value should exist of at least two or three parts sperated by colons (:) and include:
+It's value should exist of at least two or three parts seperated by colons (:) and include:
 * Either mood or sublevel
 * A comparator (e.g. = or >, etc.) (Only when comparing sublevel)
 * A value to compare to.
@@ -37,14 +37,14 @@ If the mood is neutral or bad, the CONDITIONAL is 'failed' and the action will n
 
 ### Next or last instruction
 When comparing for the next or last instruction the CONDITIONAL is a combination of two parts:
-* The decleration `nextinstruction` or `lastinstruction`
+* The declaration `nextinstruction` or `lastinstruction`
 * The type of instruction (or `mistress` for all masters and mistresses)
 
 For instance, when checking if the next instruction will be a chance to cum, use: `"nextinstruction:chance to cum"`.
 
 ### Slidetime
 When comparing for slidetime the value of CONDITIONAL is a combination of three parts:
-* The decleration `slidetime`
+* The declaration`slidetime`
 * A comparator, namely: `==`, `>=`, `<=`, `>`, `<`, or `!=`
 * The value to compare to in whole seconds, starting at 0
 
@@ -52,7 +52,7 @@ For instance, when checking for a slidetime that's not 10 use: `"slidetime:!=:10
 
 ### Strokecount
 When comparing for strokecount the value of CONDITIONAL is a combination of three parts:
-* The decleration `strokecount`
+* The declaration `strokecount`
 * A comparator, namely: `==`, `>=`, `<=`, `>`, `<`, or `!=`
 * The value to compare to at or above 0
 
