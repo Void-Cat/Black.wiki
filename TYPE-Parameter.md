@@ -4,7 +4,7 @@ Property | Description
 --- | ---
 Optional | No
 Key | `"type"`
-Values | `"chastity"`, `"ctc"`, `"ignore"`, `"instruction"`, `"item"`, `"key"`, `"mood"`, `"on"`, `"position"`, `"setslide"`, `"skip"`, `"slidetime"`, `"stop"`, `"strokecount"`, `"sublevel"`
+Values | `"chastity"`, `"contact"`, `"ctc"`, `"ignore"`, `"instruction"`, `"item"`, `"key"`, `"mood"`, `"on"`, `"position"`, `"setslide"`, `"skip"`, `"slidetime"`, `"stop"`, `"strokecount"`, `"sublevel"`
 
 ## Description
 The TYPE parameter indicates how the ACTION parameter should be interpreted, and what variables to modify.  
