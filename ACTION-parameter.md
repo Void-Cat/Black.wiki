@@ -53,7 +53,7 @@ Therefor, the ACTION value should just be a string of text.
 ### TYPE is `"item"`
 This TYPE value causes an item to appear on screen in the item menu for the user to equip.  
 The ACTION value should be an array (square brackets) with the slot and itemname. Or simply, but rather not, simply the item name.  
-For instance when equipping a color a correct value would be: `["neck", "Crazy cool collar"]`  
+For instance when equipping a collar a correct value would be: `["neck", "Crazy cool collar"]`  
 Whenever an item is equipped on a filled slot it replaces the item.  
 There's the following convention when it comes to item slots:  
 * Head
