@@ -9,7 +9,7 @@ Default | Ignored
 ## Description
 The PRIORITY parameter decides which cards to run and which cards to ignore.  
 It's an optional parameter and cards without it won't be ignored.  
-1. First PRIORITY looks at cards with the same FORS parameter (It only looks at cards with a PRIORITY value set)
+1. First PRIORITY looks at cards with the same TYPE parameter (It only looks at cards with a PRIORITY value set)
 2. It only runs the cards with the highest priority
 > Please note, if multiple cards have the same priority values, and they're the highest priority, Black will run all of them.
 
