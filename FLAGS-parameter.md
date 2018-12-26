@@ -26,7 +26,7 @@ TYPE parameters compatible with the `"no_clean"` flag (on others no effect) are:
 This card will send you back 30 slides, and any cards between this card and thirty slides back will be reactivated once drawn.  
 ```javascript
 {
-  actions: [
+  "actions": [
     {
       "start": "draw",
       "type": "setslide",
