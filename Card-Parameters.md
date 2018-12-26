@@ -40,6 +40,10 @@ It's value depends on whatever TYPE is chosen.
 The UNTIL parameter indicates when an the card should no longer check for it's START, CONDITIONAL, and FORS parameters and when to stop executing the ACTION parameter.  
 The UNTIL parameter is optional but when excluded will cause the Card to last until the end of the Tease.
 
+### [[CLEAN parameter|CLEAN parameter]]
+The CLEAN parameter allows blocking of a certain clean-up behaviour after the card in question is removed (after its UNTIL parameter has been met.)  
+The CLEAN parameter is optional, and only has an effect on certain TYPE parameters.
+
 ### [[AFTER parameter|AFTER parameter]]
 The AFTER parameter defines an action to run if the UNTIL parameter is called. Note that this can be a completely new CTIS action and can be used for some crazy shizzle.  
 It's optional and never executes before UNTIL is called. *The one exeption being when using the 'on' TYPE*
