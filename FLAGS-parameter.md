@@ -15,8 +15,12 @@ Please note that the flags should always be listed in an array (between square b
 ## Values
 Flag | Type | Description
 :--- | :---: | ---:
+`"no_clean"` | See Below | Functionally the same as the CLEAN parameter (which will be phased out over time).
 `"redraw"` | `"setslide"` | When going back in the tease, redraw all cards already drawn (when come accross).
 `"redraw_self"` | `"setslide"` | When coming accross this card again, redraw it.
+
+### TYPEs available for the `"no_clean"` flag
+TYPE parameters compatible with the `"no_clean"` flag (on others no effect) are: `"chastity"`, `"ctc"`, `"instruction"`, `"item"`, `"position"`, and `"stop"`.
 
 ## Example
 This card will send you back 30 slides, and any cards between this card and thirty slides back will be reactivated once drawn.  
