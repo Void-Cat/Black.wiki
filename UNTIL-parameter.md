@@ -69,5 +69,5 @@ The following example shows a card which runs for until a 'Chance to Cum' card a
 Also note that if the UNTIL parameter is used as the last parameter, no comma should follow it's value.
 
 > ### Learn More
-> [[Next parameter: AFTER|AFTER parameter]]  
+> [[Next parameter: CLEAN|CLEAN parameter]]  
 > [[All parameters|Card Parameters]]
