@@ -31,10 +31,8 @@ Type | Description
 The text you want to be in the message box. (This is not for the buttons when using `"options"`, that comes later)
 
 
-### `"color"`
-The background/border color of the message box. The text will always be readable, no worries.  
-You have a choice out of `"blue"`, `"green"`, `"red"`, and `"yellow"`.
-
+### `"alert"` (previously `"color"`)
+The type of the alert, changes the icon based on this value. Possible values are: `"info"`, `"success"`, `"warning"`, and `"error"`. The default value is `"info"`.
 
 ### `"time"`
 The timelimit before the messagebox fades out. If omitted it will default to the one of the following values:  
